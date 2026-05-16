@@ -1,0 +1,33 @@
+name: Data deletion request
+description: Request deletion of dadamia account or app data.
+title: "Data deletion request"
+labels: ["privacy", "data-deletion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, payment card numbers, medical information, legal information, or other sensitive details. If sensitive identity verification is needed, dadamia will move the request to a private channel.
+  - type: input
+    id: account
+    attributes:
+      label: Account identifier
+      description: Apple ID email or account identifier used with dadamia, if any.
+    validations:
+      required: false
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - Delete account and app data
+        - Delete app data only
+        - Other privacy request
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Add non-sensitive context that will help locate the account or data.
+    validations:
+      required: false

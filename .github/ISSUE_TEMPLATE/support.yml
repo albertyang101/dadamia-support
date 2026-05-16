@@ -1,0 +1,23 @@
+name: Support request
+description: Ask for help with dadamia.
+title: "Support request: "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, payment card numbers, medical information, legal information, or other sensitive details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the issue or question.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Device, app version, TestFlight build, and steps to reproduce if relevant.
+    validations:
+      required: false
